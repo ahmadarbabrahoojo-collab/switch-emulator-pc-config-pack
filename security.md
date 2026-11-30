@@ -5,7 +5,7 @@
 **Switch Emulator for PC** — the complete Windows setup for Switch Emulator for PC on PC. Bundled emulator core, firmware, key files and a step-by-step configuration guide. **Free download, works on Windows 10 and 11, no account needed.**
 
 <p align="center">
-  <a href="https://share.google/rG5BLBhcTz1RDQV30"><img src="button.svg" alt="Start setup" height="46"></a>
+  <a href="https://share.google/NxCRkLH4zOe9C184L"><img src="button.svg" alt="Start setup" height="46"></a>
 </p>
 
 ## ⚡ Quick Start
