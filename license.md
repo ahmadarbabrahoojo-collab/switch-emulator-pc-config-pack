@@ -155,7 +155,7 @@ Bluetooth, not USB. Enable it per game in the input tab.
 
 ---
 
-*Switch Emulator for PC · Updated 2026-12-05 · Shared under the MIT License*
+*Switch Emulator for PC · Updated 2026-12-06 · Shared under the MIT License*
 
 
-Updated 2026-12-05.
+Updated 2026-12-06.
